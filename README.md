@@ -46,7 +46,7 @@ from pprint import pprint
 ```
 
 ## 4. Retrieve API credentials
-Next, you’ll have to log in to your Oxylabs account to retrieve API credentials. If you don’t have an account yet, you can simply [sign up](https://dashboard.oxylabs.io/en/registration?_gl=1*1d3w2bu*_ga*MTYxNzk4NTY4OS4xNjkzMzg1MTgy*_ga_FC1FV63ZQ4*MTcwNDg4NjM5NS4xNDEuMS4xNzA0ODk3MDc3LjYwLjAuMA..*_gcl_aw*R0NMLjE3MDIwMjkzNjMuQ2p3S0NBaUFtc3VyQmhCdkVpd0E2ZS1XUEdPNkxWQkRrS2hUT0VVUGpNQzM2QURsQ1dzWElBbXVCQUVfbGFaMDFJT3lqdndkNEhOSkRCb0Nob0FRQXZEX0J3RQ..*_gcl_au*MTM0MTc1OTcxNy4xNzAxMDY5ODYxLjQ3MDAwMTI5MC4xNzA0ODczMjI5LjE3MDQ4NzU2ODM.) and go to the dashboard. There, you’ll get the necessary credentials to replace the `USERNAME` and `PASSWORD` variables in the code below:
+Next, you’ll have to log in to your Oxylabs account to retrieve API credentials. If you don’t have an account yet, you can simply [sign up](https://dashboard.oxylabs.io/en/registration?utm_source=github&utm_medium=referral&utm_content=scraping-ecommerce-websites&groupid=877.) and go to the dashboard. There, you’ll get the necessary credentials to replace the `USERNAME` and `PASSWORD` variables in the code below:
 
 ```python
 username, password = 'USERNAME', 'PASSWORD'
